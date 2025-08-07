@@ -1,0 +1,61 @@
+[project]
+name = "ur"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "black>=25.1.0",
+    "certifi>=2025.7.14",
+    "fastapi>=0.116.1",
+    "firecrawl-py>=2.16.3",
+    "isort>=6.0.1",
+    "jinja2>=3.1.6",
+    "langchain-chroma>=0.2.5",
+    "langchain-community>=0.3.27",
+    "langchain-huggingface>=0.3.1",
+    "langchain-pinecone>=0.2.11",
+    "langchain-tavily>=0.2.11",
+    "langchainhub>=0.1.21",
+    "langsmith>=0.4.9",
+    "nltk>=3.9.1",
+    "openai>=1.98.0",
+    "pillow>=11.3.0",
+    "pyfiglet>=1.0.3",
+    "python-dotenv>=1.1.1",
+    "sentence-transformers>=5.0.0",
+    "streamlit>=1.47.1",
+    "streamlit-chat>=0.1.1",
+    "tiktoken>=0.9.0",
+    "tqdm>=4.67.1",
+    "unstructured>=0.18.11",
+    "markdown>=3.5.2",
+    "uvicorn>=0.35.0",
+    "pandas>=2.3.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30.0",
+]
+
+[tool.black]
+line-length = 120
+target-version = ['py38', 'py39', 'py310', 'py311']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | _build
+  | buck-out
+  | build
+  | dist
+)/
+'''
